@@ -40,6 +40,23 @@ Install dependencies
 
 `bundle`, if not installed run `gem install bundler` first.
 
+create a .env file and put the following in it 
+
+```
+SECRET_KEY_BASE="513f80048ef46870b18575de13a211000d14a920b26ff735ff73376fbdbc6f24adeedd15b029184197bf6e607790ea72c854ec17ba3b55dd753b7e9a18dde2ee"
+GOOGLE_CLIENT_ID=""
+GOOGLE_CLIENT_SECRET=""
+ELASTICSEARCH_HOST="localhost"
+AWS_CLIENT_ID=""
+AWS_CLIENT_SECRET=""
+SUNSPOT_HOST="localhost"
+REDIS_HOST="localhost"
+# DATABASE_URL=postgresql://imiq:1c315n1c3@localhost:9111
+DATABASE_URL=postgresql://imiq:1c315n1c3@imiqdb.gina.alaska.edu
+DB_SCHEMA_DEVELOPMENT="tables,views"
+```
+
+
 set up the solr index, this will take a while
 
 `rake sunspot:solr:start`
@@ -59,8 +76,6 @@ if the second command fails reinitialize solr by
 start the server
 
 rails server -p 3001
-
-
 
 
 
