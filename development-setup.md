@@ -20,7 +20,7 @@ install the Java JDK from http://www.oracle.com/technetwork/java/javase/download
 
 ## Imiq-api setup
 
-Clone [[imiq-map|https://github.com/gina-alaska/imiq-api]] 
+Clone [[imiq-api|https://github.com/gina-alaska/imiq-api]] 
 
 `git clone git@github.com:gina-alaska/imiq-api.git`
 
