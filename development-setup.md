@@ -26,7 +26,7 @@ Clone [[imiq-api|https://github.com/gina-alaska/imiq-api]]
 
 Change to the the repo. 
 
-`cd imiq-map`
+`cd imiq-api`
 
 Check the ruby version. 
 
@@ -76,6 +76,7 @@ if the second command fails reinitialize solr by
 start the server
 
 rails server -p 3001
+*note make sure that the ports between imiq-api and imiq-map are not the same, and that the imiq-map config/secrets.yml file points the imiq-api url to the correct port.
 
 
 
